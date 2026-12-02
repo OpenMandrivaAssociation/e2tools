@@ -1,11 +1,11 @@
 Name:           e2tools
 Version:        0.0.16
-Release:        11
+Release:        12
 Summary:        Manipulate files in unmounted ext2/ext3 filesystems
 
 Group:          System/Kernel and hardware
 License:        GPLv2
-URL:            https://home.earthlink.net/~k_sheff/sw/e2tools/
+URL:            https://e2tools.github.io
 Source0:        http://home.earthlink.net/~k_sheff/sw/e2tools/%{name}-%{version}.tar.lzma
 Source1:        e2tools-test.sh
 # Thank you very much for the man pages from Debian package.
