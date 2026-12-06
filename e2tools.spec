@@ -42,7 +42,7 @@ The utilities are: e2cp e2ln e2ls e2mkdir e2mv e2rm e2tail
 
 %prep
 %setup -q
-%patch1 -p1
+%patch 1 -p1
 
 %build
 sed -i '/e2cp_LDADD/s:-L@[^@]*@::' Makefile.in || die
